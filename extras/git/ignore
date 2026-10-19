@@ -1,6 +1,9 @@
 # Incremental build files from ccls language server
 .ccls-cache
+
+# Flutter stack junk
 kls_database.db
+.dart_tool
 
 # Nix build symlink
 result

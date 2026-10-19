@@ -13,6 +13,7 @@ alias type="type -f"                # Enable func printing on zsh type
 alias vim="nvim"                    # Reflex alias to avoid confusion
 alias goyo='_kitty_color goyo_bg 0.8 nvim --cmd "let g:startgoyo = 1"'
                                     # a simpler editor.
+alias ssh='TERM=xterm _kitty_color ssh_bg 0.8 ssh'
 
 alias bake="bear -- make"           # Make with compile_commands.json
 
