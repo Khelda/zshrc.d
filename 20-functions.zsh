@@ -45,6 +45,7 @@ function _kitty_color() {
     fi
 }
 
+# common reading function
 function bat() {
     local BAT_THEME
     export BAT_THEME=$(if [[ `_get_theme` == "light" ]]; then <<< "gruvbox-light"; else <<< "gruvbox-dark"; fi)
@@ -54,6 +55,19 @@ function bat() {
         $PYTHON_FOR_BAT $ZSH_CONFIG_PATH/extras/scripts/bat.py "$@" --italic-text always
     else
         $ZSH_CONFIG_PATH/extras/scripts/bat.py "$@" --italic-text always
+    fi
+}
+
+# Reading JSON
+function jello() {
+    [ $# = 2 ] && file="$2" || file="$1"
+    # actual display
+    if [[ $# == 2 ]]; then
+        # nljson situation
+        =jello -l < "$file" | bat --language json --file-name "$file"
+    else
+        # regular json situation
+        =jello < "$file" | bat --language json --file-name "$file"
     fi
 }
 

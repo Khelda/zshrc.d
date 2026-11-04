@@ -19,6 +19,12 @@ sourcetrail_dependencies
 
 # direnv cache directory
 .direnv
+nixos.qcow2
+
+# Terraform junk
+.terraform
+terraform.tfstate
+terraform.tfstate.backup
 
 # jdtls language server junk
 .classpath

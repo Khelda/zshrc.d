@@ -1,6 +1,7 @@
 [alias]
     # remove this if you don't have gitg installed
     g = !flatpak run org.gnome.gitg
+    # common handling aliases
     adi = add *
     cam = commit -am
     stat = status -s
@@ -11,6 +12,8 @@
     # revert aliases
     revert = reset --hard
     rollback = reset --hard HEAD~1
+    # movement aliases
+    sc = switch -c
 [core]
     eol = lf
     autocrlf = false

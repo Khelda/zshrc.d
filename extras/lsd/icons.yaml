@@ -77,3 +77,4 @@ extension:
   v: 󰿈          # COQ formal proof language files
   rockspec: 󰢱   # Lua utility file
   http: 󰖟       # http request file
+  tf: 󱁢         # terraform state file
