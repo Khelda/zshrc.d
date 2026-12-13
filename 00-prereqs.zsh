@@ -1,6 +1,4 @@
-#
 # Prerequisite checking for my Z Shell config.
-#
 
 typeset -A __FAILED_DEPS
 
@@ -21,10 +19,8 @@ function __deps::print_missing() {
 function __deps::resolve() {
     # All deps matched, no need to do anything else
     if [[ ${#__FAILED_DEPS[@]} -eq 0 ]]; then return; fi
-
     >&2 echo "The following dependencies are missing:"
     __deps::print_missing
-
     if [[ -d /nix ]]
     then
         >&2 echo "It looks like Nix is installed on your system."
